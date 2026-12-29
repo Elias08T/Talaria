@@ -6,7 +6,9 @@ A concept study of a crewed spaceplane that would breathe air on the way up, rea
 
 ## Read it
 
-Open the PDF in this repository.
+Open the DOC in this repository.
+
+https://docs.google.com/document/d/1W4NI0zYLnuL5kzb-DiZx2wO-N460y4kkScF-Cmbhobo/edit?usp=drivesdk
 
 - **Part 1: The design.** The idea, how a flight works, and how it changed across versions.
 - **Part 2: What went wrong.** Which claims failed a recheck, what got fixed, and what is still unsolved.
